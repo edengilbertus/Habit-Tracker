@@ -1,0 +1,1 @@
+# ProGuard rules for Habit Tracker app

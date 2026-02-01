@@ -1,0 +1,53 @@
+# macOS
+.DS_Store
+
+# Eden Player (excluded as requested)
+Eden Player/
+
+# Android/Gradle build files - DO NOT COMMIT
+build/
+.gradle/
+**/build/
+*/build/
+**/build/*
+*.class
+*.dex
+*.apk
+*.aab
+
+# Gradle wrapper
+!gradle/wrapper/gradle-wrapper.jar
+!gradle/wrapper/gradle-wrapper.properties
+!gradlew
+!gradlew.bat
+
+# IDE files
+.idea/
+*.iml
+*.iws
+*.ipr
+.navigation/
+captures/
+
+# Local configuration file (sdk path, etc)
+local.properties
+
+# Firebase
+google-services.json
+firebase-debug.log
+
+# NDK
+obj/
+*.so
+
+# Secrets
+*.jks
+*.keystore
+*.pepk
+key.properties
+
+# Misc
+*.log
+*.swp
+*.swo
+*~

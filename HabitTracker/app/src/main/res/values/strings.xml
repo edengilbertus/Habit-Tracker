@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Habit Tracker</string>
+    <string name="onboarding_title">track</string>
+    <string name="onboarding_subtitle">your habit.</string>
+    <string name="sleep_habit">sleep 8hrs</string>
+    <string name="meditate_habit">meditate</string>
+    <string name="exercise_habit">exercise</string>
+</resources>
